@@ -1,0 +1,57 @@
+     1                                  BITS 16
+     2                                  ORG 0x7C00
+     3                                  
+     4                                  ; Atividade #2 - Programa 1: soma, subtracao e multiplicacao.
+     5                                  inicio:
+     6 00000000 FA                          cli
+     7 00000001 31C0                        xor ax, ax
+     8 00000003 8ED8                        mov ds, ax
+     9 00000005 8EC0                        mov es, ax
+    10 00000007 8ED0                        mov ss, ax
+    11 00000009 BC007C                      mov sp, 0x7C00
+    12 0000000C FB                          sti
+    13                                  
+    14 0000000D A1[8001]                    mov ax, [numero1]          ; AX = 8
+    15 00000010 0306[8201]                  add ax, [numero2]          ; AX = 8 + 3 = 11
+    16 00000014 A3[8401]                    mov [resultado_soma], ax   ; 0x7D84 = 11
+    17                                  
+    18 00000017 A1[8001]                    mov ax, [numero1]          ; AX = 8
+    19 0000001A 2B06[8201]                  sub ax, [numero2]          ; AX = 8 - 3 = 5
+    20 0000001E A3[8601]                    mov [resultado_sub], ax    ; 0x7D86 = 5
+    21                                  
+    22 00000021 A1[8001]                    mov ax, [numero1]          ; AX = 8
+    23 00000024 8B1E[8201]                  mov bx, [numero2]          ; BX = 3
+    24 00000028 F7E3                        mul bx                     ; DX:AX = AX * BX (24 cabe em AX)
+    25 0000002A A3[8801]                    mov [resultado_mul], ax    ; 0x7D88 = 24
+    26                                  
+    27                                  fim_calculos:
+    28 0000002D 90                          nop                        ; Ponto de observacao no depurador
+    29 0000002E BE[3F00]                    mov si, mensagem
+    30                                  mostrar:
+    31 00000031 AC                          lodsb
+    32 00000032 84C0                        test al, al
+    33 00000034 7406                        jz aguardar
+    34 00000036 B40E                        mov ah, 0x0E
+    35 00000038 CD10                        int 0x10
+    36 0000003A EBF5                        jmp mostrar
+    37                                  
+    38                                  aguardar:
+    39 0000003C F4                          hlt
+    40 0000003D EBFD                        jmp aguardar
+    41                                  
+    42 0000003F 417469766964616465-     mensagem db 'Atividade 2 / Programa 1: operacoes concluidas!', 0
+    42 00000048 2032202F2050726F67-
+    42 00000051 72616D6120313A206F-
+    42 0000005A 70657261636F657320-
+    42 00000063 636F6E636C75696461-
+    42 0000006C 732100             
+    43                                  
+    44 0000006F 00<rep 111h>            TIMES 0x180-($-$$) DB 0
+    45 00000180 0800                    numero1          dw 8        ; 0x7D80
+    46 00000182 0300                    numero2          dw 3        ; 0x7D82
+    47 00000184 0000                    resultado_soma   dw 0        ; 0x7D84
+    48 00000186 0000                    resultado_sub    dw 0        ; 0x7D86
+    49 00000188 0000                    resultado_mul    dw 0        ; 0x7D88
+    50                                  
+    51 0000018A 00<rep 74h>             TIMES 510-($-$$) DB 0
+    52 000001FE 55AA                    DW 0xAA55
