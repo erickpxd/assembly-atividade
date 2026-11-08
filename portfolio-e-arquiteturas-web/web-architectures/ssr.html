@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo conceitual de SSR</title>
+  <style>
+    body {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    FLUXO DO SERVER-SIDE RENDERING (SSR):
+
+    1. O navegador solicita uma página ao servidor.
+    2. O servidor recebe a requisição.
+    3. O servidor pode consultar um banco de dados ou executar regras.
+    4. O servidor gera o HTML completo.
+    5. O HTML pronto é enviado para o navegador.
+    6. O navegador apenas apresenta o conteúdo recebido.
+
+    Este arquivo é apenas uma representação conceitual de SSR.
+    Em uma aplicação real, uma tecnologia de backend seria responsável
+    por gerar este HTML antes de enviá-lo ao navegador.
+  -->
+
+  <!-- O conteúdo principal já está presente no HTML. -->
+  <main>
+    <h1>Server-Side Rendering</h1>
+    <p>
+      Este conteúdo representa uma página que foi completamente
+      renderizada pelo servidor antes de chegar ao navegador.
+    </p>
+
+    <h2>Produtos recebidos do servidor</h2>
+    <ul>
+      <li>Notebook - R$ 3500</li>
+      <li>Mouse - R$ 120</li>
+      <li>Teclado - R$ 250</li>
+    </ul>
+  </main>
+</body>
+</html>
