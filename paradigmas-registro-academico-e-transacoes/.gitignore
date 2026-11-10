@@ -1,0 +1,14 @@
+# Binários e bytecode gerados localmente
+*.class
+*.o
+*.out
+__pycache__/
+*.py[cod]
+
+# Arquivos de IDE e sistema operacional
+.idea/
+.vscode/
+.DS_Store
+
+# Binário temporário usado nos testes
+parte-1/estruturado/estudantes
