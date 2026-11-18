@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Produto</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header><h1>Cadastro de Produto</h1></header>
+
+  <main>
+    <aside>
+      <h2>Sistema de Estoque</h2>
+      <p>Preencha o formulário para cadastrar um produto.</p>
+    </aside>
+
+    <section>
+      <h2>Novo produto</h2>
+      <p id="mensagem" class="mensagem" hidden></p>
+
+      <form id="form-produto" novalidate>
+        <div class="campo campo-grande">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" minlength="3" required>
+        </div>
+
+        <div class="campo">
+          <label for="preco">Preço</label>
+          <input id="preco" name="preco" type="number" min="0.01" step="0.01" required>
+        </div>
+
+        <div class="campo">
+          <label for="quantidade">Quantidade</label>
+          <input id="quantidade" name="quantidade" type="number" min="0" step="1" required>
+        </div>
+
+        <div class="campo">
+          <label for="categoria">Categoria</label>
+          <select id="categoria" name="categoria" required>
+            <option value="">Selecione</option>
+            <option>Periféricos</option>
+            <option>Monitores</option>
+            <option>Acessórios</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="data">Data de entrada</label>
+          <input id="data" name="data" type="date" required>
+        </div>
+
+        <fieldset class="campo-grande">
+          <legend>Condição</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="condicao" value="Novo" required> Novo</label>
+            <label><input type="radio" name="condicao" value="Usado"> Usado</label>
+          </div>
+        </fieldset>
+
+        <div class="campo campo-grande">
+          <label for="descricao">Descrição</label>
+          <textarea id="descricao" name="descricao" minlength="10" required></textarea>
+        </div>
+
+        <label class="checkbox campo-grande">
+          <input name="destaque" type="checkbox"> Produto em destaque
+        </label>
+
+        <div class="acoes campo-grande">
+          <button type="reset">Limpar</button>
+          <button type="submit">Salvar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>Projeto acadêmico - Layout responsivo</footer>
+</body>
+</html>

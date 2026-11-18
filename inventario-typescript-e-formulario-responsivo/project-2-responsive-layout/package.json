@@ -1,0 +1,14 @@
+{
+  "name": "layout-responsivo-formulario",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sass scss/styles.scss css/styles.css --style=compressed --no-source-map",
+    "watch": "sass --watch scss/styles.scss css/styles.css",
+    "start": "http-server . -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "sass": "^1.92.1"
+  }
+}
