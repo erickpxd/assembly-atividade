@@ -1,0 +1,7 @@
+node_modules
+dist
+.vite
+*.local
+painel-meteorologico-spa.zip
+
+/SPA Multi-Página.zip
