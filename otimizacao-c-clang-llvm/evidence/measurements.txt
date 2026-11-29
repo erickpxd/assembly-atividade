@@ -1,0 +1,8 @@
+Loop: 100000000 iterations, 7 measurements per level, Sum: 12750000000
+Level  Arithmetic ELF/text (B)  Loop ELF/text (B)  Loop median CPU (ms)
+-O0         16096 / 1614          16088 / 1625          126.31
+-O1         16096 / 1503          16088 / 1506           43.09
+-O2         16096 / 1525          16088 / 1912           28.35
+-O3         16096 / 1525          16088 / 1912           28.49
+-Os         16096 / 1509          16088 / 1803           30.86
+-Oz         16096 / 1527          16088 / 1459           42.06
