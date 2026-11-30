@@ -1,0 +1,7 @@
+PRINT "Hello, world!"
+ADD 3, 7
+SUBTRACT 10, 4
+
+PRINT "She said: \"Hello!\""
+ADD -5, 2
+SUBTRACT 10, -4
