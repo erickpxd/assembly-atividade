@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebAssembly Metrics Tutorial</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <nav><a href="../codelab/">Fibonacci benchmark</a></nav>
+      <h1>WebAssembly Metrics Tutorial</h1>
+      <p>Calculate five metrics with functions compiled from C.</p>
+    </header>
+    <form class="panel" id="metrics-form">
+      <label for="numbers">Measurements</label>
+      <textarea id="numbers" rows="2" required aria-describedby="numbers-hint">4, 10, 7, 20, 3, 15</textarea>
+      <p class="hint" id="numbers-hint">Enter up to 100,000 signed 32-bit integers, separated by commas.</p>
+      <div class="controls">
+        <div class="field">
+          <label for="threshold">Threshold</label>
+          <input id="threshold" type="number" step="1" min="-2147483648" max="2147483647" value="8" required>
+        </div>
+        <button id="calculate" disabled>Calculate</button>
+      </div>
+      <p id="status" role="status">Loading WebAssembly…</p>
+    </form>
+    <section class="panel" id="results" aria-labelledby="results-heading" hidden>
+      <h2 id="results-heading">Results</h2>
+      <dl>
+        <div><dt>Average</dt><dd id="average"></dd></div>
+        <div><dt>Maximum</dt><dd id="maximum"></dd></div>
+        <div><dt>Minimum</dt><dd id="minimum"></dd></div>
+        <div><dt>Range</dt><dd id="range"></dd></div>
+        <div><dt id="count-label">Above threshold</dt><dd id="count"></dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
