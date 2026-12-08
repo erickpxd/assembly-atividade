@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fibonacci Benchmark</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script type="module" src="benchmark.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <nav><a href="../tutorial/">Metrics tutorial</a></nav>
+      <h1>Fibonacci Benchmark</h1>
+      <p>Compare the same recursive algorithm in JavaScript and WebAssembly.</p>
+    </header>
+    <form class="panel" id="benchmark-form">
+      <div class="controls">
+        <div class="field">
+          <label for="n">Input N</label>
+          <input id="n" type="number" value="35" min="0" max="40" step="1" required>
+        </div>
+        <button id="run" disabled>Run benchmark</button>
+        <button class="secondary" id="suite" type="button" disabled>Run four inputs</button>
+      </div>
+      <p class="hint">Suite inputs are 20, 30, 35, and 40. Each time is the median of seven samples.</p>
+      <p id="status" role="status">Loading WebAssembly…</p>
+    </form>
+    <section class="panel" id="results" aria-labelledby="results-heading" hidden>
+      <h2 id="results-heading">Results</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr>
+            <th scope="col">N</th>
+            <th scope="col">JavaScript result</th>
+            <th scope="col">Wasm result</th>
+            <th scope="col">JS (ms)</th>
+            <th scope="col">Wasm (ms)</th>
+            <th scope="col">JS − Wasm (ms)</th>
+          </tr></thead>
+          <tbody id="samples"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
