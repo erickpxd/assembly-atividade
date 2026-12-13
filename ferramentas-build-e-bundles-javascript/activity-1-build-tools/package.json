@@ -1,0 +1,14 @@
+{
+  "name": "hello-build-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "build/hello.js",
+  "files": ["build/hello.js"],
+  "scripts": {
+    "build": "node scripts/prepare.cjs",
+    "start": "node build/hello.js",
+    "test": "node --test test/hello.test.cjs",
+    "package": "npm pack --pack-destination artifacts"
+  }
+}
