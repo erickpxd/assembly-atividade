@@ -1,0 +1,63 @@
+{
+  "inputs": {
+    "node_modules/slugify/slugify.js": {
+      "bytes": 9318,
+      "imports": [],
+      "format": "cjs"
+    },
+    "src/labels.js": {
+      "bytes": 125,
+      "imports": [
+        {
+          "path": "node_modules/slugify/slugify.js",
+          "kind": "import-statement",
+          "original": "slugify"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/summary.js": {
+      "bytes": 101,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/index.js": {
+      "bytes": 332,
+      "imports": [
+        {
+          "path": "src/labels.js",
+          "kind": "import-statement",
+          "original": "./labels.js"
+        },
+        {
+          "path": "src/summary.js",
+          "kind": "import-statement",
+          "original": "./summary.js"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "dist/bundle.js": {
+      "imports": [],
+      "exports": [],
+      "entryPoint": "src/index.js",
+      "inputs": {
+        "node_modules/slugify/slugify.js": {
+          "bytesInOutput": 10693
+        },
+        "src/labels.js": {
+          "bytesInOutput": 73
+        },
+        "src/summary.js": {
+          "bytesInOutput": 44
+        },
+        "src/index.js": {
+          "bytesInOutput": 160
+        }
+      },
+      "bytes": 11525
+    }
+  }
+}
