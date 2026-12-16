@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" role="img" aria-label="CI/CD lifecycle with DevSecOps">
+<style>
+text { font-family: "DejaVu Sans", sans-serif; fill: #14283d; }
+.title { font-weight: bold; font-size: 30px; }
+.zone { font-size: 16px; font-weight: bold; fill: #15715b; }
+.step { font-size: 21px; font-weight: bold; }
+.desc { font-size: 17px; fill: #344e68; }
+.note { font-size: 17px; fill: #344e68; }
+.path { fill: none; stroke: #15715b; stroke-width: 3; marker-end: url(#arrow); }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#15715b"/></marker></defs>
+<rect width="1320" height="820" fill="#fff"/>
+<rect x="36" y="105" width="1212" height="173" rx="18" fill="#f0f5fb"/>
+<rect x="36" y="331" width="1212" height="173" rx="18" fill="#f0f5fb"/>
+<rect x="36" y="557" width="1212" height="173" rx="18" fill="#f0f5fb"/>
+<text x="52" y="46" class="title">CI/CD lifecycle with DevSecOps</text>
+<path class="path" d="M1240 645 H1280 V83 H237 V114" stroke-dasharray="8 7"/>
+<text x="512" y="73" class="note">Incidents and new vulnerabilities return to the backlog</text>
+<path class="path" d="M410 192 L470 192"/>
+<path class="path" d="M825 192 L885 192"/>
+<path class="path" d="M1067 259 L1067 340"/>
+<path class="path" d="M895 418 L835 418"/>
+<path class="path" d="M480 418 L420 418"/>
+<path class="path" d="M237 485 L237 566"/>
+<path class="path" d="M410 644 L470 644"/>
+<path class="path" d="M825 644 L885 644"/>
+<rect x="65" y="124" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="84" y="156" class="zone">STEP 1</text>
+<text x="84" y="186" class="step">Plan &amp; model threats</text>
+<text x="84" y="213" class="desc">Identify assets and threats.</text>
+<text x="84" y="237" class="desc">Set security acceptance criteria.</text>
+<rect x="480" y="124" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="499" y="156" class="zone">STEP 2</text>
+<text x="499" y="186" class="step">Code &amp; review</text>
+<text x="499" y="213" class="desc">Protect branches and review code.</text>
+<text x="499" y="237" class="desc">Check for exposed secrets.</text>
+<rect x="895" y="124" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="914" y="156" class="zone">STEP 3</text>
+<text x="914" y="186" class="step">Build &amp; scan</text>
+<text x="914" y="213" class="desc">Use a constrained build runner.</text>
+<text x="914" y="237" class="desc">Scan code and dependencies.</text>
+<rect x="895" y="350" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="914" y="382" class="zone">STEP 4</text>
+<text x="914" y="412" class="step">Verify security</text>
+<text x="914" y="439" class="desc">Run functional and security tests.</text>
+<text x="914" y="463" class="desc">Block policy violations.</text>
+<rect x="480" y="350" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="499" y="382" class="zone">STEP 5</text>
+<text x="499" y="412" class="step">Attest &amp; sign</text>
+<text x="499" y="439" class="desc">Generate an SBOM and provenance.</text>
+<text x="499" y="463" class="desc">Sign the versioned artifact.</text>
+<rect x="65" y="350" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="84" y="382" class="zone">STEP 6</text>
+<text x="84" y="412" class="step">Verify in staging</text>
+<text x="84" y="439" class="desc">Check signature and provenance.</text>
+<text x="84" y="463" class="desc">Test a controlled environment.</text>
+<rect x="65" y="576" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="84" y="608" class="zone">STEP 7</text>
+<text x="84" y="638" class="step">Approve release</text>
+<text x="84" y="665" class="desc">Check policy, scan results and</text>
+<text x="84" y="689" class="desc">time-limited exceptions.</text>
+<rect x="480" y="576" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="499" y="608" class="zone">STEP 8</text>
+<text x="499" y="638" class="step">Deploy &amp; verify</text>
+<text x="499" y="665" class="desc">Recheck the digest and signature.</text>
+<text x="499" y="689" class="desc">Use limited deployment access.</text>
+<rect x="895" y="576" width="345" height="135" rx="14" fill="#fff" stroke="#15715b" stroke-width="2"/>
+<text x="914" y="608" class="zone">STEP 9</text>
+<text x="914" y="638" class="step">Detect &amp; respond</text>
+<text x="914" y="665" class="desc">Monitor alerts and dependencies.</text>
+<text x="914" y="689" class="desc">Contain, patch and learn.</text>
+<text x="52" y="763" class="note">Failed security gate → block promotion and remediate, or use an approved, expiring exception.</text>
+<text x="52" y="788" class="note">Runtime incident → contain, restore a trusted release, investigate the root cause, and retest.</text>
+</svg>

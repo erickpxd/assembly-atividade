@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" role="img" aria-label="CI/CD lifecycle with build tools">
+<style>
+text { font-family: "DejaVu Sans", sans-serif; fill: #14283d; }
+.title { font-weight: bold; font-size: 30px; }
+.zone { font-size: 16px; font-weight: bold; fill: #174f90; }
+.step { font-size: 21px; font-weight: bold; }
+.desc { font-size: 17px; fill: #344e68; }
+.note { font-size: 17px; fill: #344e68; }
+.path { fill: none; stroke: #174f90; stroke-width: 3; marker-end: url(#arrow); }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#174f90"/></marker></defs>
+<rect width="1320" height="820" fill="#fff"/>
+<rect x="36" y="105" width="1212" height="173" rx="18" fill="#f0f5fb"/>
+<rect x="36" y="331" width="1212" height="173" rx="18" fill="#f0f5fb"/>
+<rect x="36" y="557" width="1212" height="173" rx="18" fill="#f0f5fb"/>
+<text x="52" y="46" class="title">CI/CD lifecycle with build tools</text>
+<path class="path" d="M1240 645 H1280 V83 H237 V114" stroke-dasharray="8 7"/>
+<text x="512" y="73" class="note">Feedback from production returns to planning</text>
+<path class="path" d="M410 192 L470 192"/>
+<path class="path" d="M825 192 L885 192"/>
+<path class="path" d="M1067 259 L1067 340"/>
+<path class="path" d="M895 418 L835 418"/>
+<path class="path" d="M480 418 L420 418"/>
+<path class="path" d="M237 485 L237 566"/>
+<path class="path" d="M410 644 L470 644"/>
+<path class="path" d="M825 644 L885 644"/>
+<rect x="65" y="124" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="84" y="156" class="zone">STEP 1</text>
+<text x="84" y="186" class="step">Plan</text>
+<text x="84" y="213" class="desc">Define scope, acceptance criteria</text>
+<text x="84" y="237" class="desc">and release goals.</text>
+<rect x="480" y="124" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="499" y="156" class="zone">STEP 2</text>
+<text x="499" y="186" class="step">Code &amp; review</text>
+<text x="499" y="213" class="desc">Open a pull request and review</text>
+<text x="499" y="237" class="desc">the proposed change.</text>
+<rect x="895" y="124" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="914" y="156" class="zone">STEP 3</text>
+<text x="914" y="186" class="step">Build</text>
+<text x="914" y="213" class="desc">Restore locked dependencies and</text>
+<text x="914" y="237" class="desc">produce the build output.</text>
+<rect x="895" y="350" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="914" y="382" class="zone">STEP 4</text>
+<text x="914" y="412" class="step">Test</text>
+<text x="914" y="439" class="desc">Run automated checks and block</text>
+<text x="914" y="463" class="desc">changes when tests fail.</text>
+<rect x="480" y="350" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="499" y="382" class="zone">STEP 5</text>
+<text x="499" y="412" class="step">Package</text>
+<text x="499" y="439" class="desc">Publish a versioned artifact</text>
+<text x="499" y="463" class="desc">and record its checksum.</text>
+<rect x="65" y="350" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="84" y="382" class="zone">STEP 6</text>
+<text x="84" y="412" class="step">Validate in staging</text>
+<text x="84" y="439" class="desc">Promote that exact artifact and</text>
+<text x="84" y="463" class="desc">run smoke and integration tests.</text>
+<rect x="65" y="576" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="84" y="608" class="zone">STEP 7</text>
+<text x="84" y="638" class="step">Approve release</text>
+<text x="84" y="665" class="desc">Record the release decision</text>
+<text x="84" y="689" class="desc">and link the artifact to its commit.</text>
+<rect x="480" y="576" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="499" y="608" class="zone">STEP 8</text>
+<text x="499" y="638" class="step">Deploy</text>
+<text x="499" y="665" class="desc">Roll out gradually, check health</text>
+<text x="499" y="689" class="desc">and roll back if needed.</text>
+<rect x="895" y="576" width="345" height="135" rx="14" fill="#fff" stroke="#174f90" stroke-width="2"/>
+<text x="914" y="608" class="zone">STEP 9</text>
+<text x="914" y="638" class="step">Operate &amp; learn</text>
+<text x="914" y="665" class="desc">Monitor service health and</text>
+<text x="914" y="689" class="desc">feed findings into planning.</text>
+<text x="52" y="763" class="note">Failed build or test → fix the code and rerun. Failed staging check → hold the release.</text>
+<text x="52" y="788" class="note">Unhealthy deployment → pause the rollout, restore the previous healthy version, and investigate.</text>
+</svg>
